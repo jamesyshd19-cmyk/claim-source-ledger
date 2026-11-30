@@ -1,0 +1,8 @@
+# Claim-Source Ledger
+
+> Keep claims, exact passages, source locators, and human check status together in a local browser ledger.
+
+- [Live demo](https://skdas20.github.io/claim-source-ledger/)
+- [Source and quick start](https://github.com/skdas20/claim-source-ledger)
+
+No account is needed. MIT licensed. Build and test with Node.js 24.

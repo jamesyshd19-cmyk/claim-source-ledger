@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Record exactly what a source says, where to find it, and whether someone has checked your interpretation."><title>Claim-Source Ledger</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script>
+</head><body><main><header><p class="eyebrow">Research and writing</p><h1>Keep the evidence beside the claim.</h1><p>Record exactly what a source says, where to find it, and whether someone has checked your interpretation.</p></header>
+<div class="grid">
+<section class="panel editor"><h2>Record evidence</h2>
+<form id="entry">
+<label for="claim">Claim</label><textarea id="claim" rows="2" maxlength="400" required></textarea>
+<label for="source">Source title or reference</label><input id="source" maxlength="240" required>
+<label for="locator">Page, section, or timestamp</label><input id="locator" maxlength="100" required>
+<label for="passage">Exact passage or observation</label><textarea id="passage" rows="3" maxlength="1500" required></textarea>
+<div class="actions"><button type="submit">Add claim</button><button type="button" id="sample" class="secondary">Load example</button></div>
+</form></section>
+<section class="panel"><h2>Evidence ledger</h2>
+<p id="count"></p><ol id="records"></ol>
+<button id="export">Download ledger</button></section>
+</div><p id="status" role="status"></p>
+<footer><label><input id="show-credit" type="checkbox" checked> Show template credit</label>
+<a id="credit" href="https://github.com/skdas20/claim-source-ledger">Built with claim-source-ledger by skdas20</a></footer>
+</main></body></html>
